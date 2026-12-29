@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Reservas Afrodite e Santa</title>
-<meta name="claude:search" content="Página de reservas e lista de aniversário para Afrodite Bar e Santa Lounge Club, em duas abas, com temas de deuses gregos e orgulho LGBT. A pessoa vê como cada casa funciona, preenche um formulário e envia o pedido pelo WhatsApp.">
+<meta name="claude:search" content="Página de reservas e lista de aniversário para Afrodite Music Bar e Santa Lounge Club, em duas abas, com temas de deuses gregos e orgulho LGBT. A pessoa vê como cada casa funciona, preenche um formulário e envia o pedido pelo WhatsApp.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Unbounded:wght@600;800&family=Figtree:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Jost:wght@400;500;700&display=swap">
 <style>
 /* layout: abas no topo; por casa, "como funciona" e formulário lado a lado (empilha no celular) */
-:root{color-scheme:dark;--bg:#1a0508;--card:#2a0a10;--fg:#fbeee6;--mute:#d6ada6;--line:#6b2a2c;--accent:#e8bd6a;--on:#2a0a10;--titulo:Cinzel,Georgia,serif}
-[data-casa="santa"]{--bg:#120a24;--card:#1e1238;--fg:#f7f3ff;--mute:#bfb2dc;--line:#43306e;--accent:#ff6ec7;--on:#210516;--titulo:Unbounded,system-ui,sans-serif}
+:root{color-scheme:dark;--bg:#1a0508;--card:#2a0a10;--fg:#fbeee6;--mute:#d6ada6;--line:#6b2a2c;--accent:#e8bd6a;--on:#2a0a10;--titulo:Poppins,system-ui,sans-serif}
+[data-casa="santa"]{--bg:#120a24;--card:#1e1238;--fg:#f7f3ff;--mute:#bfb2dc;--line:#43306e;--accent:#ff6ec7;--on:#210516;--titulo:Poppins,system-ui,sans-serif}
 *{box-sizing:border-box}
-body{margin:0;color:var(--fg);background:#1a0508;font:16px/1.55 Figtree,system-ui,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body{margin:0;color:var(--fg);background:#1a0508;font:16px/1.55 Jost,system-ui,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 body:has([data-casa="santa"]){background:#120a24}
 main{color:var(--fg);max-width:920px;margin:0 auto;padding-block:24px 40px}
 h1,h2,h3{font-family:var(--titulo);text-wrap:balance;line-height:1.1;margin:0}
@@ -33,7 +33,7 @@ label{display:grid;gap:4px;font-weight:500;min-width:0}
 input,select,textarea{font:inherit;width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
 .check{display:flex;gap:10px;align-items:flex-start}.check input{width:auto;margin-top:5px}
 .send{display:block;text-align:center;padding:14px;border-radius:10px;background:var(--accent);color:var(--on);font-weight:700;text-decoration:none}
-.ghost{font:500 .9rem Figtree,system-ui,sans-serif;padding:8px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--fg);cursor:pointer}
+.ghost{font:500 .9rem Jost,system-ui,sans-serif;padding:8px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--fg);cursor:pointer}
 .link{color:var(--accent);font-weight:700}
 .note{font-size:.9rem;color:var(--mute);margin:0}
 .err{color:var(--accent);font-weight:700;margin:0}
@@ -48,19 +48,22 @@ input,select,textarea{font:inherit;width:100%;padding:10px;border:1px solid var(
 .deuses div{border-top:2px solid var(--accent);padding-top:8px}.deuses b{font-family:var(--titulo);display:block}.deuses span{color:var(--mute);font-size:.92rem}
 .extra{margin-top:32px}
 [data-casa="santa"] .send{background:linear-gradient(90deg,#ff9a5c,#ff6ec7,#b59bff)}
+h1,h2,h3,.deuses b{font-weight:700;line-height:1.2}
+h2{font-size:1.35rem!important}h3{font-size:1.15rem}.deuses b{font-size:1.05rem}.tabs button{font-size:.95rem!important}
+.fotos.santa img:first-child{object-position:10% 50%}
 footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-size:.9rem;color:var(--mute)}
 </style>
 </head>
 <body>
 <main id="app" data-casa="afrodite">
 <nav class="tabs" role="tablist">
-<button role="tab" id="t-afrodite" data-t="afrodite" aria-controls="afrodite">Afrodite Bar</button>
+<button role="tab" id="t-afrodite" data-t="afrodite" aria-controls="afrodite">Afrodite Music Bar</button>
 <button role="tab" id="t-santa" data-t="santa" aria-controls="santa">Santa Lounge Club</button>
 </nav>
 
 <section id="afrodite" role="tabpanel" aria-labelledby="t-afrodite">
 <div class="faixa" aria-hidden="true"></div>
-<header class="topo"><div><h1>Afrodite Bar</h1><p>A casa da deusa do amor · @afrodite.riopreto</p></div><svg viewBox="0 0 100 90" aria-hidden="true" fill="none" stroke="#e8bd6a" stroke-width="2.5" stroke-linejoin="round"><path d="M50 82L8 40Q8 24 22 24Q24 10 38 14Q50 0 62 14Q76 10 78 24Q92 24 92 40Z"/><path d="M50 82L22 24M50 82L38 14M50 82V7M50 82L62 14M50 82L78 24"/><path d="M38 80h24v8H38z"/></svg></header>
+<header class="topo"><div><h1>Afrodite Music Bar</h1><p>A casa da deusa do amor · @afrodite.riopreto</p></div><svg viewBox="0 0 100 90" aria-hidden="true" fill="none" stroke="#e8bd6a" stroke-width="2.5" stroke-linejoin="round"><path d="M50 82L8 40Q8 24 22 24Q24 10 38 14Q50 0 62 14Q76 10 78 24Q92 24 92 40Z"/><path d="M50 82L22 24M50 82L38 14M50 82V7M50 82L62 14M50 82L78 24"/><path d="M38 80h24v8H38z"/></svg></header>
 <div class="fotos"><img src="afrodite-fachada.jpg" alt="Fachada do Afrodite iluminada de vermelho, com público na calçada"><img src="afrodite-salao.jpg" alt="Salão do Afrodite com mesas, painel de deuses gregos e letreiro em neon"></div>
 <div class="grid">
 <div><h2>Como funciona</h2>
@@ -70,7 +73,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
 <h2>Reservar mesa</h2>
 <label>Seu nome<input id="a-nome" data-req autocomplete="name"></label>
 <label>Dia<select id="a-data" class="datas"></select></label>
-<label>Quantas pessoas<input id="a-qtd" data-req type="number" min="1" inputmode="numeric"></label>
+<label>Informar a quantidade de pessoas<input id="a-qtd" data-req type="number" min="1" inputmode="numeric"></label>
 <label>Horário de chegada (máximo 20h30)<select id="a-hora"><option>20h00</option><option>20h15</option><option selected>20h30</option></select></label>
 <label>Observação (opcional)<textarea id="a-obs" rows="2"></textarea></label>
 </form>
@@ -82,7 +85,8 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
 
 <section id="santa" role="tabpanel" aria-labelledby="t-santa" hidden>
 <div class="orgulho" aria-hidden="true"></div>
-<header class="topo"><div><h1>Santa Lounge Club</h1><p>Boate gay · orgulho na pista · +18 · @santaloungeclub</p></div><svg viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="bola"><circle cx="50" cy="58" r="36"/></clipPath></defs><path d="M50 0V22" stroke="#bfb2dc" stroke-width="2"/><circle cx="50" cy="58" r="36" fill="#b59bff"/><g clip-path="url(#bola)" stroke="#120a24" stroke-width="2" fill="none"><path d="M14 34H86M14 46H86M14 58H86M14 70H86M14 82H86M50 22V94"/><ellipse cx="50" cy="58" rx="14" ry="36"/><ellipse cx="50" cy="58" rx="27" ry="36"/></g><path d="M80 16l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#ff6ec7"/></svg></header>
+<header class="topo"><div><h1>Santa Lounge Club</h1><p>Boate LGBTQIAPN+ · orgulho na pista · +18 · @santaloungeclub</p></div><svg viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="bola"><circle cx="50" cy="58" r="36"/></clipPath></defs><path d="M50 0V22" stroke="#bfb2dc" stroke-width="2"/><circle cx="50" cy="58" r="36" fill="#b59bff"/><g clip-path="url(#bola)" stroke="#120a24" stroke-width="2" fill="none"><path d="M14 34H86M14 46H86M14 58H86M14 70H86M14 82H86M50 22V94"/><ellipse cx="50" cy="58" rx="14" ry="36"/><ellipse cx="50" cy="58" rx="27" ry="36"/></g><path d="M80 16l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#ff6ec7"/></svg></header>
+<div class="fotos santa"><img src="santa-fachada.jpg" alt="Fachada do Santa Lounge Club à noite"><img src="santa-pista.jpg" alt="Pista lotada do Santa com globos espelhados e luzes rosa e roxas"></div>
 <div class="grid">
 <div><h2>Como funciona</h2>
 <dl><div><dt>Sexta</dt><dd>23h às 5h</dd></div><div><dt>Sábado</dt><dd>23h59 às 6h</dd></div><div><dt>Idade mínima</dt><dd>18 anos</dd></div></dl>
@@ -110,7 +114,7 @@ document.querySelectorAll('.datas').forEach(s=>dias.forEach(t=>s.add(new Option(
 const v=id=>$(id).value.trim();
 const casas={
  afrodite:{rotulo:'Enviar pedido de reserva',
-  texto:()=>['Olá! Quero reservar uma mesa no *Afrodite Bar*.','Nome: '+v('a-nome'),'Dia: '+v('a-data'),'Pessoas: '+v('a-qtd'),v('a-hora')&&'Chegada: '+v('a-hora'),v('a-obs')&&'Obs.: '+v('a-obs')].filter(Boolean).join('\n'),
+  texto:()=>['Olá! Quero reservar uma mesa no *Afrodite Music Bar*.','Nome: '+v('a-nome'),'Dia: '+v('a-data'),'Pessoas: '+v('a-qtd'),v('a-hora')&&'Chegada: '+v('a-hora'),v('a-obs')&&'Obs.: '+v('a-obs')].filter(Boolean).join('\n'),
   erro:()=>!v('a-nome')?'Informe seu nome.':!(Number(v('a-qtd'))>=1)?'Informe quantas pessoas vão.':''},
  santa:{rotulo:'Enviar lista de aniversário',
   texto:()=>{const l=v('s-lista').split('\n').map(x=>x.trim()).filter(Boolean);
